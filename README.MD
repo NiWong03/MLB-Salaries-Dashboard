@@ -21,6 +21,10 @@ In baseball, a team can provide a departing free agent player with a qualifying 
 Use the provided dataset to write a program or application that determines the monetary value of the upcoming qualifying offer and displays the amount along with any other relevant information or visualizations to the user. Note that while the URL and general format of the data will be consistent, the data itself can change slightly with each page load, so make sure your code pulls the data each time it is run and expect the final result to change each time.
 
 The source code for Question 2 consists of a Flask backend (data.py) and a React frontend (located in the frontend/ directory). The backend is built with Python and Flask to fetch and parse player salary data from the provided HTML endpoint in real-time, calculating the qualifying offer as the average of the top 125 salaries and exposing this data through a RESTful API. The frontend is a single-page application developed with React and Material UI that communicates with the Flask backend to display an interactive dashboard featuring the qualifying offer amount, salary distribution visualizations, and comprehensive player statistics in an intuitive, user-friendly interface.
+## Live Demo
+
+The frontend application dashboard is deployed and accessible at:  
+**[https://phillies-oa-h1bu-1he50wssp-niwong03s-projects.vercel.app/](https://phillies-oa-h1bu-1he50wssp-niwong03s-projects.vercel.app/)**
 
 ## Local Deployment
 
